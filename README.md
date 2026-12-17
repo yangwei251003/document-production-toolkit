@@ -10,6 +10,13 @@
 
 0.2新增20个会话程序，见[会话源码与验证范围](docs/session-guide.md)。0.1的35个源码与已验证DOCX结果完整保留。
 
+## 独立模块与案例
+
+各目录保留自己的源码、使用说明及许可。请在所选子目录中安装依赖、运行或测试，避免混用环境和本地数据。
+
+- [campus-material-toolkit](cases/campus-material-toolkit/) · [打开在线演示](https://yangwei251003.github.io/document-production-toolkit/campus/)　校园物料工具集：海报打包、图片目录、PDF及DOCX生成，以合成素材展示可运行流程。
+
+
 ## 能做什么
 
 - 浏览55个脚本的来源、版本、依赖与执行边界，50个Python程序、4个PowerShell程序和1个JavaScript程序均保留。

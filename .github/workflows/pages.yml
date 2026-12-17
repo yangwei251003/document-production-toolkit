@@ -29,6 +29,12 @@ jobs:
       - run: python -m document_toolkit session-demo --output .session-demo-build
       - run: python tools/assemble_preview.py --resume .demo-build/review --session .session-demo-build/review --output _site
       - uses: actions/configure-pages@v5
+      - name: Assemble independent previews
+        run: |
+          cd cases/campus-material-toolkit
+          cp -R docs/demo ../../_site/campus
+          cp LICENSE THIRD_PARTY_NOTICES.md ../../_site/campus/
+          cp -R licenses ../../_site/campus/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
