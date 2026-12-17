@@ -239,7 +239,17 @@ ul.mini li::before{content:"·";position:absolute;left:0;color:var(--blue);font-
 <body><a href="../index.html" style="display:inline-block;padding:12px 24px">返回材料总览</a>
 <aside style="padding:16px 24px;background:#032b41;color:#fff;font:16px/1.5 system-ui;max-width:100%;box-sizing:border-box">SYNTHETIC DEMONSTRATION · Newly fabricated input. No original budget, personnel information or business copy is included.</aside>
 
-<header class="cover">
+<section id="outline">
+<h1>校园旧物交换日</h1><p>一份虚构活动简报，用于演示字段与排版的关系。</p>
+<h2>把闲置物品交给下一位同学</h2>
+<p>周六下午，图书馆前广场设图书、文具和运动用品三个交换区。志愿者在入口登记物品，发放编号卡，闭场前按编号归还未换出的物品。</p>
+<p>筹备组提前一天确认场地与雨备教室。结束后汇总参与人数、成功交换数和待认领物品。</p>
+<button id="mapping" aria-expanded="false" aria-controls="raw">查看字段映射</button>
+<div id="keys" hidden><p>以下为示例填法。展开后保留生成器原始字段编号。</p>
+<ul><li>field_0002 · 校园公益</li><li>field_0003 · 交换日</li><li>field_0004 · 校园旧物交换日</li><li>field_0006 · 图书区</li><li>field_0007 · 文具区</li><li>field_0008 · 运动用品区</li><li>field_0009 · 志愿者服务台</li></ul></div>
+</section>
+<style>#outline{max-width:780px;margin:auto;padding:6vw 24px}#outline p,#outline ul{margin:1.3em 0}#mapping{padding:12px 16px;background:#164b63;color:white;border:none;border-radius:8px;font:inherit}#raw{overflow:auto;max-width:100%}</style>
+<div id="raw" hidden><header class="cover">
   <div class="cv-eyebrow">Synthetic field_0002 · Synthetic field_0003</div>
   <h1 class="cv-h1">Synthetic field_0004 · EXAMPLE Synthetic field_0005</h1>
   <div class="cv-h2">Synthetic field_0006 · Synthetic field_0007 · Synthetic field_0008 · Synthetic field_0009</div>
@@ -1034,5 +1044,13 @@ ul.mini li::before{content:"·";position:absolute;left:0;color:var(--blue);font-
 <div class="end">— Synthetic field_0380 · EXAMPLE Synthetic field_0022 EXAMPLE Synthetic field_0023 —</div></section>
   </main>
 </div>
-</body>
+</div><script>
+const toggle=document.querySelector('#mapping')
+toggle.onclick=()=>{
+ const raw=document.querySelector('#raw')
+ document.querySelector('#keys').hidden=raw.hidden=!raw.hidden
+ toggle.setAttribute('aria-expanded',String(!raw.hidden))
+ toggle.textContent=raw.hidden?'查看字段映射':'收起字段映射'
+}
+</script></body>
 </html>

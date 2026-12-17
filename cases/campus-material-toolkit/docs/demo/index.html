@@ -4,4 +4,37 @@
 <a href="sample-plan.pdf">策划案（PDF）</a>
 <a href="sample-organization.docx" download>组织方案（DOCX）</a>
 <a href="posters.zip" download>全部海报（ZIP）</a>
-</nav></header><main><article><a href="posters/poster-01.png" target="_blank"><img loading="lazy" src="posters/poster-01.png" alt="poster-01"></a><p>poster-01</p></article><article><a href="posters/poster-02.png" target="_blank"><img loading="lazy" src="posters/poster-02.png" alt="poster-02"></a><p>poster-02</p></article><article><a href="posters/poster-03.png" target="_blank"><img loading="lazy" src="posters/poster-03.png" alt="poster-03"></a><p>poster-03</p></article><article><a href="posters/poster-04.png" target="_blank"><img loading="lazy" src="posters/poster-04.png" alt="poster-04"></a><p>poster-04</p></article><article><a href="posters/poster-05.png" target="_blank"><img loading="lazy" src="posters/poster-05.png" alt="poster-05"></a><p>poster-05</p></article><article><a href="posters/poster-06.png" target="_blank"><img loading="lazy" src="posters/poster-06.png" alt="poster-06"></a><p>poster-06</p></article><article><a href="posters/poster-07.png" target="_blank"><img loading="lazy" src="posters/poster-07.png" alt="poster-07"></a><p>poster-07</p></article><article><a href="posters/poster-08.png" target="_blank"><img loading="lazy" src="posters/poster-08.png" alt="poster-08"></a><p>poster-08</p></article><article><a href="posters/poster-09.png" target="_blank"><img loading="lazy" src="posters/poster-09.png" alt="poster-09"></a><p>poster-09</p></article><article><a href="posters/poster-10.png" target="_blank"><img loading="lazy" src="posters/poster-10.png" alt="poster-10"></a><p>poster-10</p></article><article><a href="posters/poster-11.png" target="_blank"><img loading="lazy" src="posters/poster-11.png" alt="poster-11"></a><p>poster-11</p></article><article><a href="posters/poster-12.png" target="_blank"><img loading="lazy" src="posters/poster-12.png" alt="poster-12"></a><p>poster-12</p></article><article><a href="posters/poster-13.png" target="_blank"><img loading="lazy" src="posters/poster-13.png" alt="poster-13"></a><p>poster-13</p></article><article><a href="posters/poster-14.png" target="_blank"><img loading="lazy" src="posters/poster-14.png" alt="poster-14"></a><p>poster-14</p></article><article><a href="posters/poster-15.png" target="_blank"><img loading="lazy" src="posters/poster-15.png" alt="poster-15"></a><p>poster-15</p></article><article><a href="posters/poster-16.png" target="_blank"><img loading="lazy" src="posters/poster-16.png" alt="poster-16"></a><p>poster-16</p></article></main></html>
+</nav></header>
+<section id="lookup">
+<label>按成果查找 <select id="kind"><option>海报</option><option>策划案</option><option>展板与印刷</option></select></label>
+<p id="spec" aria-live="polite"></p>
+<a id="source">生成脚本</a> · <a id="list">输出清单</a>
+</section>
+<style>#lookup{margin:0 4vw 22px;background:white;padding:18px;line-height:1.6}#lookup select{font:inherit;padding:8px}
+#lookup a,main article a{color:#174d67;text-decoration:underline}main[hidden]{display:none}main article{overflow-wrap:anywhere}
+</style><main><article><a href="posters/poster-01.png" target="_blank"><img loading="lazy" src="posters/poster-01.png" alt="poster-01"></a><p>poster-01</p></article><article><a href="posters/poster-02.png" target="_blank"><img loading="lazy" src="posters/poster-02.png" alt="poster-02"></a><p>poster-02</p></article><article><a href="posters/poster-03.png" target="_blank"><img loading="lazy" src="posters/poster-03.png" alt="poster-03"></a><p>poster-03</p></article><article><a href="posters/poster-04.png" target="_blank"><img loading="lazy" src="posters/poster-04.png" alt="poster-04"></a><p>poster-04</p></article><article><a href="posters/poster-05.png" target="_blank"><img loading="lazy" src="posters/poster-05.png" alt="poster-05"></a><p>poster-05</p></article><article><a href="posters/poster-06.png" target="_blank"><img loading="lazy" src="posters/poster-06.png" alt="poster-06"></a><p>poster-06</p></article><article><a href="posters/poster-07.png" target="_blank"><img loading="lazy" src="posters/poster-07.png" alt="poster-07"></a><p>poster-07</p></article><article><a href="posters/poster-08.png" target="_blank"><img loading="lazy" src="posters/poster-08.png" alt="poster-08"></a><p>poster-08</p></article><article><a href="posters/poster-09.png" target="_blank"><img loading="lazy" src="posters/poster-09.png" alt="poster-09"></a><p>poster-09</p></article><article><a href="posters/poster-10.png" target="_blank"><img loading="lazy" src="posters/poster-10.png" alt="poster-10"></a><p>poster-10</p></article><article><a href="posters/poster-11.png" target="_blank"><img loading="lazy" src="posters/poster-11.png" alt="poster-11"></a><p>poster-11</p></article><article><a href="posters/poster-12.png" target="_blank"><img loading="lazy" src="posters/poster-12.png" alt="poster-12"></a><p>poster-12</p></article><article><a href="posters/poster-13.png" target="_blank"><img loading="lazy" src="posters/poster-13.png" alt="poster-13"></a><p>poster-13</p></article><article><a href="posters/poster-14.png" target="_blank"><img loading="lazy" src="posters/poster-14.png" alt="poster-14"></a><p>poster-14</p></article><article><a href="posters/poster-15.png" target="_blank"><img loading="lazy" src="posters/poster-15.png" alt="poster-15"></a><p>poster-15</p></article><article><a href="posters/poster-16.png" target="_blank"><img loading="lazy" src="posters/poster-16.png" alt="poster-16"></a><p>poster-16</p></article></main><script>
+const route=document.querySelector('#kind'), grid=document.querySelector('main')
+const catalog=[
+ ['16 张合成海报。每张下方提供原图尺寸和同一打包流程。','tools/demo.py','posters.zip','下载整包'],
+ ['从虚构活动简介切换到字段映射，核对 HTML 与 DOCX。','workflows/early-document-builders/build_html.js','early-generator/index.html','查看策划案'],
+ ['6 块展板、裁切模拟与 8 × 10 cm 打印 PDF。','supplement/demo.py','supplement/index.html','检查印刷输出']
+]
+function choose(){
+ const [text,src,url,label]=catalog[route.selectedIndex]
+ document.querySelector('#spec').textContent=text
+ document.querySelector('#source').href='https://github.com/yangwei251003/document-production-toolkit/blob/main/cases/campus-material-toolkit/'+src
+ const link=document.querySelector('#list')
+ link.href=url;link.textContent=label
+ grid.hidden=route.selectedIndex!==0
+}
+route.onchange=choose;choose()
+grid.querySelectorAll('article').forEach(article=>{
+ const img=article.querySelector('img'),box=article.querySelector('p')
+ const update=()=>box.textContent=img.alt+' · '+img.naturalWidth+' × '+img.naturalHeight+' px'
+ if(img.naturalWidth)update()
+ else img.addEventListener('load',update)
+ const a=document.querySelector('#source').cloneNode(true)
+ a.removeAttribute('id');a.textContent='生成与打包脚本'
+ box.after(a)
+})
+</script></html>
